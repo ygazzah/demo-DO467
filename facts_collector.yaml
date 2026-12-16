@@ -2,5 +2,5 @@
   gather_facts: true
   tasks:
     - debug:
-         msg: hello ! I am collecting facts !!llll
+         msg: hello ! I am collecting facts !ùù
 
